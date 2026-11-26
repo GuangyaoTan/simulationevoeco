@@ -29,3 +29,21 @@ I used AI to help me understand the coursework requirements and make a ten-day p
 I will start by looking through the R code for Part 1 and trying to understand how the functions work. Then I will run the deterministic model using the given parameters before moving on to the stochastic model.
 
 I want to make sure the basic model works before changing anything.
+
+### 2026-11-26 19:25 — Day 1: First model test
+
+**What I did**
+
+I set up RStudio and connected my GitHub repository to my computer. I then loaded the `Demographic.R` file and used the matrices provided by the lecturer to test the deterministic model.
+
+I started with 10 adults and ran the model for 24 time steps. The code worked without any errors and returned 25 values, including the starting population. The population increased from 10 to about 46.61 by the end of the simulation.
+
+I also saved the code as `01_deterministic_test.R` and pushed it to GitHub.
+
+**AI Usage**
+
+I used AI to understand the model parameters. I ran the code myself and checked the results in RStudio.
+
+**Reflection and Next Steps**
+
+The deterministic model seems to work with the given parameters. My next step is to test the stochastic model and investigate any errors before starting the comparison plots.
