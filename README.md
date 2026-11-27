@@ -47,3 +47,25 @@ I used AI to understand the model parameters. I ran the code myself and checked 
 **Reflection and Next Steps**
 
 The deterministic model seems to work with the given parameters. My next step is to test the stochastic model and investigate any errors before starting the comparison plots.
+
+### 2026-11-27 [16:28] — Day 2: Stochastic population model
+
+**Plan for today**
+
+Today I will continue working on Part 1. Yesterday I managed to run the deterministic model, so my next step is to get the stochastic model working.
+
+I will first look through the functions in `Demographic.R` and check a few possible problems in the code. I want to understand what each function does before changing anything.
+
+Once the code works, I will run the stochastic model with starting populations of 10 and 100 adults. I will use different random seeds to compare several simulation runs.
+
+**What I expect**
+
+I expect the stochastic simulations to give different results each time, even when the starting population is the same. I also think smaller populations may be more affected by random births and deaths.
+
+**Testing**
+
+I will start with short simulations and check that the results have the correct length and contain valid population sizes. I will also check whether using the same random seed produces the same result.
+
+**AI Usage**
+
+I plan to use AI to review the code and help identify possible errors.
