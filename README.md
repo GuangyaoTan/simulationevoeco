@@ -69,3 +69,27 @@ I will start with short simulations and check that the results have the correct 
 **AI Usage**
 
 I plan to use AI to review the code and help identify possible errors.
+
+### 2026-11-27 [17:21] — Day 2: Results and reflection
+
+**What I did today**
+
+Today I worked on the stochastic population model. At first, the code did not run because the `sum_vect()` function was missing. I added the function and managed to get the simulation working.
+
+I also found that `rmultinom()` was making 11 random draws when only one was needed. I changed this to improve the code and kept the original file unchanged.
+
+After fixing the code, I tested the model again. All the tests passed, including checking that the same random seed gave the same results.
+
+I then made Figure 1A to compare deterministic and stochastic population changes. I used starting populations of 10 and 100 adults, with five stochastic runs for each. The graph shows that smaller populations have more variation relative to their size.
+
+**AI Usage**
+
+I used AI to help find problems in the code and checked the results myself.
+
+**Reflection and Next Steps**
+
+I learned that even a small error in the code can stop the whole simulation. I also noticed that different random runs can give quite different results, especially for smaller populations.
+
+Tomorrow I will work on Figure 1B and use the HTC cluster to estimate extinction probabilities for different starting population sizes.
+
+
