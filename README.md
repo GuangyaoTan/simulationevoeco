@@ -92,4 +92,23 @@ I learned that even a small error in the code can stop the whole simulation. I a
 
 Tomorrow I will work on Figure 1B and use the HTC cluster to estimate extinction probabilities for different starting population sizes.
 
+### 2026-11-29 [17:56] — Day 3: Extinction probability simulations
+
+**Plan for today**
+
+Today I will continue with Part 1 and work on Figure 1B. I have already completed Figure 1A, so the next step is to investigate how starting population size affects the chance of extinction.
+
+I will use starting populations of 3, 10, 30 and 100 adults, and run each simulation for 120 time steps. I plan to use the HTC cluster to run multiple simulations and calculate the extinction probability for each population size.
+
+**What I expect**
+
+I expect smaller populations to have a higher chance of extinction because random changes in births and deaths may have a greater effect on them.
+
+**Testing**
+
+I will first test the simulation code on my computer before submitting jobs to the cluster. I will check the output length, random seeds and whether extinction is recorded correctly.
+
+**AI Usage**
+
+I plan to use AI to check the cluster scripts.
 
