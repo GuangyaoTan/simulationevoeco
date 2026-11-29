@@ -112,3 +112,25 @@ I will first test the simulation code on my computer before submitting jobs to t
 
 I plan to use AI to check the cluster scripts.
 
+### 2026-11-29 [20:31] — Day 3: Results and reflection
+
+**What I did today**
+
+Today I wrote a batch simulation script for Part 1 to investigate how starting population size affects extinction probability.
+
+I tested the script on my computer using starting populations of 3, 10, 30 and 100 adults. I ran two simulations for each population size, with 120 time steps per simulation. The script worked and saved the results correctly.
+
+I also wrote a script for Figure 1B. It loads the results, calculates extinction probabilities and creates a graph with 95% confidence intervals.
+
+In the small test, one of the two populations starting with 3 adults went extinct. None of the other six simulations went extinct. However, the sample size was too small to draw any conclusions.
+
+I have decided to leave the full HTC simulations until Day 8, when I will use the university computing system.
+
+**Reflection and Next Steps**
+
+I learned how to save simulation results, load them again and calculate extinction probabilities.
+
+The local workflow is now working, but Figure 1B is not finished because it still needs the full HTC results.
+
+Tomorrow I will move on to Part 2 and start building the neutral community model in R.
+
