@@ -134,3 +134,32 @@ The local workflow is now working, but Figure 1B is not finished because it stil
 
 Tomorrow I will move on to Part 2 and start building the neutral community model in R.
 
+### 2026-11-30 [19:40] — Day 4: Starting the neutral community model
+
+**Plan for today**
+
+Today I will start Part 2 of the coursework. The aim is to build a neutral community model in R and study how species richness changes over time.
+
+I will use a community of 100 individuals, a speciation rate of 0.1 and a simulation length of 200 generations.
+
+I will start by writing a function for one neutral step, where an individual dies and is replaced by a new individual. The new individual will either belong to an existing species or become a new species.
+
+I will then test the function with small communities before running the full simulation.
+
+**What I expect**
+
+I expect the number of species to change over time because of random deaths, reproduction and speciation.
+
+I also want to see whether communities starting with one species and communities starting with many species eventually reach a similar level of species richness.
+
+**Testing**
+
+I will check that the community size stays constant, species identities are recorded correctly and the simulation can be repeated using the same random seed.
+
+**AI Usage**
+
+I plan to use AI to help review the R code.
+
+**Next Steps**
+
+Once the basic neutral model works, I will use it to produce the species richness time series and species abundance distributions required for Figure 2.
