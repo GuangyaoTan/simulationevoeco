@@ -163,3 +163,31 @@ I plan to use AI to help review the R code.
 **Next Steps**
 
 Once the basic neutral model works, I will use it to produce the species richness time series and species abundance distributions required for Figure 2.
+
+### 2026-11-30 [20:37] — Day 4: Neutral community model results and reflection
+
+**What I did today**
+
+Today I started Part 2 of the coursework and built a basic neutral community model in R.
+
+I first wrote a function to simulate one neutral step, where one individual dies and is replaced by the offspring of another individual. The offspring can also become a new species with a probability of 0.1.
+
+I then created a function to simulate one generation and tested it using a community of 100 individuals. The community size stayed constant, and the reproducibility test passed.
+
+Next, I ran the model for 200 generations using two different initial conditions: 100 different species and only one species.
+
+The simulations ran without errors. The community starting with 100 species finished with 24 species, while the community starting with one species finished with 23.
+
+I also plotted the species richness over time. Both communities appeared to approach a similar range of species richness, although more analysis is needed to confirm dynamic equilibrium.
+
+**AI Usage**
+
+I used AI to test code. I ran the simulations myself in RStudio and checked the outputs and graph.
+
+**Reflection and Next Steps**
+
+I learned how random deaths, reproduction and speciation can change the number of species in a community.
+
+I found it interesting that two communities starting with very different species richness ended with similar numbers of species.
+
+Tomorrow I will continue Part 2 by calculating species abundance distributions using octaves and combining the results into the final two-panel Figure 2.
