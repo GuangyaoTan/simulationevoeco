@@ -76,3 +76,36 @@ neutral_generation <- function(community, next_species_id, nu) {
   ))
 }
 
+
+# Convert species abundances into octaves
+#
+# Octave 1: species with 1 individual
+# Octave 2: species with 2-3 individuals
+# Octave 3: species with 4-7 individuals
+# Octave 4: species with 8-15 individuals
+# And so on.
+
+species_octaves <- function(community) {
+  
+  if (length(community) == 0) {
+    stop("Community cannot be empty")
+  }
+  
+  # Count individuals belonging to each species
+  abundances <- as.numeric(table(community))
+  
+  # Assign each species to an octave
+  octave_index <- floor(log2(abundances)) + 1L
+  
+  # Keep a consistent number of octave categories
+  n_octaves <- floor(log2(length(community))) + 1L
+  
+  # Count species in each octave
+  octaves <- tabulate(
+    octave_index,
+    nbins = n_octaves
+  )
+  
+  return(octaves)
+}
+
