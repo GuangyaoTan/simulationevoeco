@@ -220,4 +220,26 @@ I plan to use AI to help review the R code and identify possible errors. I will 
 
 My aim is to finish Part 2 today and have a clear research question for Part 3 before starting the more substantial model development tomorrow.
 
+### 2026-12-01 [18:40] — Day 5: Part 3 model testing
 
+**What I did**
+
+Today I started Part 3 by developing a nearly-neutral invasion model based on the neutral community model from Part 2.
+
+I decided to investigate how reproductive advantage affects the probability that an introduced species replaces the resident community.
+
+The model uses random mortality and fitness-weighted reproduction. I decided to stop speciation during the invasion phase to keep the model simple and avoid confusing species identity with descendants of the invader.
+
+I ran 17 tests in RStudio, and all passed.
+
+For a community of 20 individuals with a competitive advantage of 0.1, the simulated fixation probability was 0.099 from 2,000 repetitions. This was close to the theoretical value of 0.1032.
+
+**AI Usage**
+
+I used AI to test scripts, and review the research design and identify possible implementation risks. I ran the code and checked the results myself.
+
+**Reflection and Next Steps**
+
+The initial tests suggest that the model is behaving as expected. However, the tests do not guarantee that the larger simulations will run efficiently on the university HPC cluster.
+
+My next step is to benchmark the model using the intended community size and prepare the HPC scripts, output files and analysis pipeline before visiting the university.
