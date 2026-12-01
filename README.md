@@ -191,3 +191,33 @@ I learned how random deaths, reproduction and speciation can change the number o
 I found it interesting that two communities starting with very different species richness ended with similar numbers of species.
 
 Tomorrow I will continue Part 2 by calculating species abundance distributions using octaves and combining the results into the final two-panel Figure 2.
+
+### 2026-12-01 [17:01] — Day 5: Completing Part 2 and starting Part 3
+
+**Plan for today**
+
+Today I will continue Part 2 of the coursework. Yesterday I successfully simulated species richness over 200 generations using two different initial conditions.
+
+My first task is to calculate species abundance distributions using octaves. I will then investigate the community structure at dynamic equilibrium by collecting results from several generations rather than using only one observation.
+
+I will combine the species richness time series and species abundance distributions into the final two-panel figure for Part 2.
+
+After completing Part 2, I will start planning Part 3 by choosing an ecological question and considering how to develop the neutral model.
+
+**What I expect**
+
+I expect the two communities to approach similar species richness and species abundance distributions over time, despite having different initial conditions.
+
+**Testing**
+
+I will test the octave calculations using small examples with known species abundances. I will also check that the final figure can be reproduced using a fixed random seed and that the complete script runs within one minute.
+
+**AI Usage**
+
+I plan to use AI to help review the R code and identify possible errors. I will run the code and check the results myself.
+
+**Next Steps**
+
+My aim is to finish Part 2 today and have a clear research question for Part 3 before starting the more substantial model development tomorrow.
+
+
