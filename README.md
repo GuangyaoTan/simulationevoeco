@@ -243,3 +243,31 @@ I used AI to test scripts, and review the research design and identify possible 
 The initial tests suggest that the model is behaving as expected. However, the tests do not guarantee that the larger simulations will run efficiently on the university HPC cluster.
 
 My next step is to benchmark the model using the intended community size and prepare the HPC scripts, output files and analysis pipeline before visiting the university.
+
+### 2026-12-02 [18:01] — Day 6: Preparing HPC deployment
+
+**Plan**
+
+Today I will prepare the HPC execution workflow for Part 1 and check that both Part 1 and Part 3 can be deployed reliably during my single university HPC visit.
+
+For Part 1, I will preserve the tested demographic model and make minimal changes to the batch execution script. My priorities are separating local and formal results, preventing accidental file overwriting, checking random seeds and preparing PBS submission scripts.
+
+I also plan to verify the analysis pipeline and prepare clear instructions for checking HPC outputs and collecting results.
+
+**Predictions**
+
+I expect the Part 1 extinction probability to be highest for the smallest initial population and to decrease as initial population size increases.
+
+I expect the local smoke tests to produce correctly named output files without affecting formal results. Invalid inputs should cause clear errors.
+
+**AI use**
+
+I used AI to review the existing Part 1 scripts and identify risks.
+
+**Testing strategy**
+
+I will first run small local tests, verify file contents, repeat completed jobs to check overwrite protection, and test incorrect job indices and run modes. I will also test the Shell scripts locally before using PBS.
+
+**Next steps**
+
+Once these checks pass, I will complete the HPC deployment checklist and prepare the remaining Part 3 report components.
