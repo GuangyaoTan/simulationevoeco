@@ -271,3 +271,37 @@ I will first run small local tests, verify file contents, repeat completed jobs 
 **Next steps**
 
 Once these checks pass, I will complete the HPC deployment checklist and prepare the remaining Part 3 report components.
+
+### 2026-12-02 [19:01] — Day 6: HPC pipeline testing and validation
+
+**Work completed**
+
+I updated the Part 1 extinction simulation script to separate local tests, smoke tests and formal HPC runs. I also prepared PBS array and single-job submission scripts. The corrected demographic model was left unchanged.
+
+I updated the Figure 1B analysis script to support local testing, smoke testing, complete formal analysis and explicitly incomplete analysis.
+
+**Testing and results**
+
+The Part 1 R script and both Shell scripts passed syntax checks. A local smoke test completed eight simulations using the array script, and the single-job script correctly recognised the existing output without overwriting it.
+
+I tested the overwrite protection by rerunning a completed task and changing its replicate count. The script skipped a compatible result and rejected incompatible settings. The saved file's SHA-256 checksum remained unchanged.
+
+The Figure 1B smoke and local-test analyses both completed successfully.
+
+Using synthetic data in a separate temporary directory, I tested the partial analysis with five of twenty tasks (800 records). The script correctly reported fifteen missing tasks and labelled the plot as incomplete.
+
+I then tested the formal analysis with twenty synthetic task files (3,200 records). The script validated all records and generated PDF, PNG, CSV and RDA outputs. It also correctly rejected a deliberately corrupted random seed.
+
+**Problems and limitations**
+
+The partial-data plot has some overlap between its main title and subtitle. This is a presentation issue to fix before using the fallback figure.
+
+All simulations and analysis tests today were performed on my Mac or with synthetic test data. They do not constitute a completed university HPC experiment. Actual PBS execution, cluster R availability and job logs still need to be verified.
+
+**AI use and reflection**
+
+I used AI to review the code.
+
+**Next steps**
+
+On 3 December, I will verify HPC access and R availability, run small cluster smoke tests, submit the compulsory Part 1 and Part 3 formal jobs, check their completion, and collect the results and separate stdout/stderr logs. I will then run the formal analyses on the verified HPC outputs.

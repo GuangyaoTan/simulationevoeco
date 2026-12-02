@@ -11,3 +11,12 @@ results/part3/local_test/
 results/part3/hpc_smoke/
 results/part3/analysis/local_test/
 results/part3/analysis/smoke/
+# Part 1 HPC smoke-test data and figures
+results/part1/hpc_smoke/
+figures/part1/Figure1B_HPC_SMOKE.png
+figures/part1/Figure1B_HPC_SMOKE.pdf
+
+# Part 1 incomplete-analysis fallback
+results/part1/partial/
+figures/part1/Figure1B_PARTIAL_INCOMPLETE.png
+figures/part1/Figure1B_PARTIAL_INCOMPLETE.pdf
