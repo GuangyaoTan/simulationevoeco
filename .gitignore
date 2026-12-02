@@ -3,3 +3,11 @@
 .RData
 .Ruserdata
 .DS_Store
+# Part 1 local simulation data
+results/part1/local_test/
+
+# Part 3 local testing data
+results/part3/local_test/
+results/part3/hpc_smoke/
+results/part3/analysis/local_test/
+results/part3/analysis/smoke/
