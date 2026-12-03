@@ -305,3 +305,41 @@ I used AI to review the code.
 **Next steps**
 
 On 3 December, I will verify HPC access and R availability, run small cluster smoke tests, submit the compulsory Part 1 and Part 3 formal jobs, check their completion, and collect the results and separate stdout/stderr logs. I will then run the formal analyses on the verified HPC outputs.
+
+### 2026-12-03 [13:30] — Day 7: University HPC simulations
+
+**Plan**
+
+Today is my only planned visit to the university HPC facilities. My main priority is to complete the compulsory HPC simulations for Part 1 and Part 3, verify that the results are valid, and preserve the output files and job logs.
+
+I will first check access to the HPC login node, the PBS job scheduler, the availability of R and the project files. Before submitting full-scale simulations, I will run small smoke tests and inspect their outputs for errors.
+
+For Part 1, the formal experiment consists of 20 array tasks, with 40 stochastic simulations for each of four initial adult population sizes (3, 10, 30 and 100). This gives 3,200 simulations in total, each lasting 120 time steps.
+
+For Part 3, I plan to run 20 array tasks, each containing 250 independent invasion simulations for each selection advantage (s = 0, 0.02, 0.05 and 0.1), giving 20,000 simulations in total. I will use the previously tested model and analysis pipeline without changing the scientific assumptions.
+
+**Predictions**
+
+For Part 1, I predict that populations starting with fewer adults will have a higher probability of extinction after 120 time steps.
+
+For Part 3, I predict that increasing the competitive advantage of a single introduced species will increase its probability of successful establishment. I will also investigate how the time to fixation varies with competitive advantage among successful invasions.
+
+**Testing and risk management**
+
+The execution and analysis pipelines were tested locally before today's visit. However, these tests do not guarantee successful execution on the university HPC.
+
+I will verify the actual cluster environment, submit small tests before formal jobs, monitor PBS job status, check result files and keep representative standard-output and standard-error logs.
+
+I will keep local and smoke-test data separate from formal HPC results. If some jobs fail, I will identify the missing tasks and attempt to rerun them. I will not describe incomplete results as a complete experiment.
+
+**AI use**
+
+I am using AI to help organise the HPC workflow, interpret command outputs and troubleshoot any deployment problems.
+
+**Success criteria**
+
+My goal is to obtain valid HPC-generated results for both compulsory experiments, preserve the required logs and submission scripts, and transfer the results safely for subsequent analysis and reporting.
+
+**Next steps**
+
+After the HPC runs, I will check the completeness of the datasets, generate the final figures, document the actual results and any problems encountered, and update this Development Diary again.
