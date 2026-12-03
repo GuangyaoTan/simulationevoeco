@@ -343,3 +343,35 @@ My goal is to obtain valid HPC-generated results for both compulsory experiments
 **Next steps**
 
 After the HPC runs, I will check the completeness of the datasets, generate the final figures, document the actual results and any problems encountered, and update this Development Diary again.
+
+### 2026-12-03 — Day 7: Results and reflection
+
+**HPC execution**
+
+I successfully accessed Imperial's CX3 HPC cluster, verified PBSPro and loaded R/4.6.1-gfbf-2026.1. Both Part 1 and Part 3 passed their initial HPC smoke tests before the formal experiments were submitted.
+
+For Part 1, all 20 PBS array tasks completed successfully. The formal analysis validated all 3,200 simulations, with 800 replicates per initial population size. The estimated extinction probabilities were 0.43625 (3 adults), 0.04125 (10 adults), 0 (30 adults) and 0 (100 adults). These results supported my prediction that smaller initial populations would be more vulnerable to extinction within 120 time steps. Figure 1B and the CSV/RDA summary files were generated successfully.
+
+For Part 3, all 20 formal array tasks completed successfully. The analysis validated 80 RDS blocks containing 20,000 invasion simulations, with no missing blocks or censored runs. The observed fixation probabilities were 0.0126, 0.0248, 0.0426 and 0.0936 for selection advantages s = 0, 0.02, 0.05 and 0.1, respectively. Fixation probability increased with competitive advantage, consistent with my prediction. The theoretical fixation probabilities also fell within the corresponding 95% confidence intervals. The formal summary and three-panel PDF figure were saved.
+
+**Problems and solutions**
+
+The first Part 1 plotting attempt failed because the HPC login node did not provide an X11 display. The simulation data were unaffected. I confirmed that Cairo was available and reran the analysis with the Cairo bitmap device, which generated the required PNG and PDF successfully.
+
+I also accidentally submitted the Part 3 formal array twice. I cancelled the duplicate PBS job before continuing and retained the original job. The final formal dataset passed the analysis pipeline's completeness and integrity checks.
+
+**Reproducibility and backup**
+
+Both formal experiments produced 20 successful stdout logs and no non-empty stderr logs. I retained three representative stdout/stderr pairs for each part, along with the PBS submission scripts.
+
+I transferred the complete HPC archive to my Mac and verified that the compressed backup could be read. The formal data, analysis outputs and relevant logs were then integrated into the local project. The Part 3 PBS script was updated to load the verified R module and retain separate stdout/stderr logs.
+
+**Reflection**
+
+The local pipeline tests were useful, but the real HPC runs revealed cluster-specific issues that were not apparent during local development. Validating the individual task outputs and then analysing the complete datasets provided stronger evidence of successful execution than relying on PBS job status alone.
+
+The compulsory HPC computations are now complete. Plan B was not needed. The next stage is to inspect and refine the figures, interpret the results, and prepare the final coursework report.
+
+**AI use**
+
+AI assisted with organising commands, interpreting HPC diagnostics and troubleshooting the plotting issue. I checked the actual outputs, task logs and analysis results before recording the conclusions.

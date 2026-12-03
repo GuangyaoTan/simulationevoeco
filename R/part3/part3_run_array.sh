@@ -16,12 +16,12 @@
 #PBS -N p3_invasion
 #PBS -l walltime=01:00:00
 #PBS -l select=1:ncpus=1:mem=1gb
-#PBS -J 1-20
+#PBS -j n
 
 # ===== CLUSTER-SPECIFIC (verify on Day 7 against the Imperial HPC docs) =====
 # Copy the module line(s) that load R exactly as given in the course / RCS
 # documentation, then remove the leading "#". Do not guess module names.
-# module load <R module from the documentation>
+module load R/4.6.1-gfbf-2026.1 || exit 3
 # ============================================================================
 
 echo "=== Part 3 array job ==="
