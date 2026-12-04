@@ -375,3 +375,69 @@ The compulsory HPC computations are now complete. Plan B was not needed. The nex
 **AI use**
 
 AI assisted with organising commands, interpreting HPC diagnostics and troubleshooting the plotting issue. I checked the actual outputs, task logs and analysis results before recording the conclusions.
+
+### 2026-12-04 — Day 8: Figure review and results preparation
+
+**Plan**
+
+Today I will review the figures and simulation results from all three parts of the coursework.
+
+For Part 1, I will check Figure 1A and Figure 1B, focusing on the population dynamics, extinction probabilities and presentation of the results.
+
+For Part 2, I will review the species richness trajectories and octave distributions, checking whether the figures accurately represent the neutral community simulations.
+
+For Part 3, I will examine the three-panel figure generated from the formal HPC results and prepare a conceptual diagram to explain the model structure and invasion process.
+
+**Predictions**
+
+For Part 1, I expect extinction probability to decrease as initial population size increases.
+
+For Part 2, I expect communities starting from different species compositions to approach similar levels of species richness.
+
+For Part 3, I expect fixation probability to increase with competitive advantage, although the effect on fixation time may be more complicated.
+
+**Testing**
+
+I will compare the figures with the numerical results, check the axis labels and legends, and identify any presentation problems. I will not change the validated model assumptions or rerun the completed HPC simulations.
+
+**AI use**
+
+I will use AI to assist with reviewing figure presentation.
+
+**Next steps**
+
+After completing the figure review, I will organise the final outputs and record today's results and reflections. The Part 3 report will be written on Day 10.
+
+### 2026-12-04 — Day 8: Results and reflection
+
+**Work completed**
+
+Today I reviewed the final figures for all three parts of the coursework.
+
+For Part 1, I checked Figure 1A and Figure 1B. The figures clearly distinguish deterministic and stochastic population dynamics and show the extinction probabilities estimated from the formal HPC simulations.
+
+For Part 2, I reviewed the two-panel neutral community figure. The species richness trajectories from contrasting initial conditions approached similar ranges, and the octave distributions showed broadly comparable community structures.
+
+For Part 3, I inspected the three-panel HPC results figure. The simulated fixation probabilities increased with competitive advantage, and the theoretical predictions were within the corresponding 95% confidence intervals.
+
+I also created a conceptual workflow diagram for the nearly-neutral invasion model using Base R. It illustrates the burn-in process, invader introduction, stochastic competition and possible simulation outcomes.
+
+**Testing and validation**
+
+I checked all figures for major scientific inconsistencies, unclear labels and presentation problems. No major issues requiring changes were identified.
+
+The conceptual diagram was generated as a PDF using a reproducible R script. I preserved the validated simulation models and formal HPC results without modification.
+
+**Reflection**
+
+Reviewing the figures together helped me understand how the three parts of the coursework connect. Part 1 demonstrates demographic stochasticity, Part 2 explores neutral community dynamics, and Part 3 extends the neutral framework to investigate competitive advantage.
+
+The figures and numerical results are now organised for the final report.
+
+**AI use**
+
+AI assisted with reviewing the figures.
+
+**Next steps**
+
+On Day 9, I will focus on writing the Part 1 and Part 2 report sections. The Part 3 report will be written on Day 10.
